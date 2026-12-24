@@ -1,13 +1,15 @@
 ---
-title: Home
+title: Homepage
 layout: home
 nav_order: 1
 ---
-# Home Page
-Hi there! I am a current graduate student at The University of Texas at San Antonio pursuing my Masters in Mathematics. 
+# Homepage
 
-This is my personal website where I have compiled somethings about myself.
+Hi there! I am a current graduate student at The University of Texas at San Antonio pursuing my MS in Mathematics. 
 
-# Some Links
-- [CV](assets/files/CV.pdf)
-- [GitHub](https://github.com/GWDeLong)
+This is my personal website where I have compiled somethings about myself. Feel free to look around!
+
+## Some Links
+
+[CV](assets/files/CV.pdf){: .btn }
+[GitHub](https://github.com/GWDeLong){: .btn }
