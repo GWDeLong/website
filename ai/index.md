@@ -21,9 +21,9 @@ For transparency, I employ the Reported Engagement with AI Level or [REAL Rating
 
 ## Recommended Materials
 
-<details open markdown="block">
+<details>
   <summary>
-    Reading
+    ## Reading
   </summary>
 	The [American Mathematics Society](https://www.ams.org/home/page) has compiled [a great list of resources](https://www.ams.org/ai/ai), some of which I have duplicated below among other resources.
 - [Leiden Declaration on Artificial Intelligence and Mathematics][Leiden]
@@ -40,9 +40,9 @@ Below is an excerpt from [The University of Warwick's AI policy][WMI] that caugh
 > - A [Microsoft study from 2025](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf) found that using Generative AI inhibits your critical thinking and problem solving skills. This was backed up with similar findings in a [subsequent study at MIT](https://www.media.mit.edu/publications/your-brain-on-chatgpt/) looking at the use of AI to help write essays.
 </details>
 
-<details open markdown="block">
+<details>
   <summary>
-    Software
+    ## Software
   </summary>
 	Most of these tools, all of which are free, are found in the [Better Internet Guide][Deshittification] below, however I enjoy lists.
 
