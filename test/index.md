@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Your Post Title"
+title: "Test"
 nav_exclude: true
 katex: true
 ---
