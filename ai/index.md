@@ -24,7 +24,7 @@ For transparency, I employ the Reported Engagement with AI Level or [REAL Rating
 <details>
   <summary><h2>
     Reading
-  </h2></summary><div>
+  </h2></summary><span>
 	The [American Mathematics Society](https://www.ams.org/home/page) has compiled [a great list of resources](https://www.ams.org/ai/ai), some of which I have duplicated below among other resources.
 - [Leiden Declaration on Artificial Intelligence and Mathematics][Leiden]
 - [Buckmaster's Post: Mathematics is a subject for the young][Tao]
@@ -38,7 +38,7 @@ Below is an excerpt from [The University of Warwick's AI policy][WMI] that caugh
 > - The environmental impact of using AI is huge - in 2024, [the Washington Post](https://www.washingtonpost.com/technology/2024/09/18/energy-ai-use-electricity-water-data-centers/) found that having ChatGPT generate one 100-word email used around 500ml of water, and enough electricity to power 14 light bulbs for an hour.
 > - AI data centres also continue to use large amounts of energy - something that will only continue to grow, as shown by [Wired](https://www.wired.com/story/new-research-energy-electricity-artificial-intelligence-ai/) in 2025.
 > - A [Microsoft study from 2025](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf) found that using Generative AI inhibits your critical thinking and problem solving skills. This was backed up with similar findings in a [subsequent study at MIT](https://www.media.mit.edu/publications/your-brain-on-chatgpt/) looking at the use of AI to help write essays.
-</div></details>
+</span></details>
 
 <details>
   <summary><h2>
