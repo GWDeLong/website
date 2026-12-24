@@ -4,10 +4,10 @@ theme: just-the-docs
 color_scheme: dark
 favicon_ico: "/assets/images/moth.ico"
 
-url: https://GWDeLong.github.io/Website
+url: https://GWDeLong.github.io/website
 
 aux_links:
-    <img src="/Website/assets/images/not_AI.png" alt="Real Good AI Rating 0" style="height:150%;"/>: "https://gwdelong.github.io/Website/ai/"
+    <img src="/website/assets/images/not_AI.png" alt="Real Good AI Rating 0" style="height:150%;"/>: "https://gwdelong.github.io/website/ai/"
 
 
     
