@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Teaching
-nav_order: 2
+nav_order: 3
 ---
 # Pedagogy
 My teaching philosophy is defined by empathy and equity. I believe that every student is capable of
